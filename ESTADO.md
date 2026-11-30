@@ -16,5 +16,6 @@
 | 12     | Enseñanza | La segunda venida de Cristo (Hechos 1:11; 1 Tesalonicenses 4:16-17) | 2026-11-09  | [entregas/EscuelaTeologia_S12_ENSENANZA_la-segunda-venida-de-cristo.pdf](entregas/EscuelaTeologia_S12_ENSENANZA_la-segunda-venida-de-cristo.pdf) |
 | 13     | Doctrina | El juicio final (Apocalipsis 20:11-15; 2 Corintios 5:10) | 2026-11-16  | [entregas/EscuelaTeologia_S13_DOCTRINA_el-juicio-final.pdf](entregas/EscuelaTeologia_S13_DOCTRINA_el-juicio-final.pdf) |
 | 14     | Enseñanza | La iglesia como cuerpo de Cristo (1 Corintios 12:12-27; Efesios 1:22-23) | 2026-11-23  | [entregas/EscuelaTeologia_S14_ENSENANZA_la-iglesia-como-cuerpo-de-cristo.pdf](entregas/EscuelaTeologia_S14_ENSENANZA_la-iglesia-como-cuerpo-de-cristo.pdf) |
+| 15     | Doctrina | La oración y el ayuno (Mateo 6:5-18; Hechos 13:2-3) | 2026-11-30  | [entregas/EscuelaTeologia_S15_DOCTRINA_la-oracion-y-el-ayuno.pdf](entregas/EscuelaTeologia_S15_DOCTRINA_la-oracion-y-el-ayuno.pdf) |
 
-**Próxima entrega:** Semana 15 · Doctrina · tema = primer pendiente `[ ]` en [`ROADMAP.md`](ROADMAP.md).
+**Próxima entrega:** Semana 16 · Enseñanza · tema = primer pendiente `[ ]` en [`ROADMAP.md`](ROADMAP.md).

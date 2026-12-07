@@ -26,7 +26,7 @@ continuar, en vez de repetir un tema ya cubierto.
 - [x] El juicio final (Apocalipsis 20:11-15; 2 Corintios 5:10) — Semana 13
 - [x] La iglesia como cuerpo de Cristo (1 Corintios 12:12-27; Efesios 1:22-23) — Semana 14
 - [x] La oración y el ayuno (Mateo 6:5-18; Hechos 13:2-3) — Semana 15
-- [ ] La mayordomía y las ofrendas (Malaquías 3:10; 2 Corintios 9:6-7)
+- [x] La mayordomía y las ofrendas (Malaquías 3:10; 2 Corintios 9:6-7) — Semana 16
 - [ ] El matrimonio y la familia según el diseño bíblico (Efesios 5:22-33; Génesis 2:24)
 - [ ] La guerra espiritual (Efesios 6:10-18)
 - [ ] Los dones del Espíritu Santo (1 Corintios 12:1-11)

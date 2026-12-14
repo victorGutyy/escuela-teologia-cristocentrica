@@ -27,7 +27,7 @@ continuar, en vez de repetir un tema ya cubierto.
 - [x] La iglesia como cuerpo de Cristo (1 Corintios 12:12-27; Efesios 1:22-23) — Semana 14
 - [x] La oración y el ayuno (Mateo 6:5-18; Hechos 13:2-3) — Semana 15
 - [x] La mayordomía y las ofrendas (Malaquías 3:10; 2 Corintios 9:6-7) — Semana 16
-- [ ] El matrimonio y la familia según el diseño bíblico (Efesios 5:22-33; Génesis 2:24)
+- [x] El matrimonio y la familia según el diseño bíblico (Efesios 5:22-33; Génesis 2:24) — Semana 17
 - [ ] La guerra espiritual (Efesios 6:10-18)
 - [ ] Los dones del Espíritu Santo (1 Corintios 12:1-11)
 - [ ] El fruto del Espíritu (Gálatas 5:22-23)

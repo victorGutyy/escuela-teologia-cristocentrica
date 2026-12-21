@@ -19,5 +19,6 @@
 | 15     | Doctrina | La oración y el ayuno (Mateo 6:5-18; Hechos 13:2-3) | 2026-11-30  | [entregas/EscuelaTeologia_S15_DOCTRINA_la-oracion-y-el-ayuno.pdf](entregas/EscuelaTeologia_S15_DOCTRINA_la-oracion-y-el-ayuno.pdf) |
 | 16     | Enseñanza | La mayordomía y las ofrendas (Malaquías 3:10; 2 Corintios 9:6-7) | 2026-12-07  | [entregas/EscuelaTeologia_S16_ENSENANZA_la-mayordomia-y-las-ofrendas.pdf](entregas/EscuelaTeologia_S16_ENSENANZA_la-mayordomia-y-las-ofrendas.pdf) |
 | 17     | Doctrina | El matrimonio y la familia según el diseño bíblico (Efesios 5:22-33; Génesis 2:24) | 2026-12-14  | [entregas/EscuelaTeologia_S17_DOCTRINA_el-matrimonio-y-la-familia-segun-el-diseno-biblico.pdf](entregas/EscuelaTeologia_S17_DOCTRINA_el-matrimonio-y-la-familia-segun-el-diseno-biblico.pdf) |
+| 18     | Enseñanza | La guerra espiritual (Efesios 6:10-18) | 2026-12-21  | [entregas/EscuelaTeologia_S18_ENSENANZA_la-guerra-espiritual.pdf](entregas/EscuelaTeologia_S18_ENSENANZA_la-guerra-espiritual.pdf) |
 
-**Próxima entrega:** Semana 18 · Enseñanza · tema = primer pendiente `[ ]` en [`ROADMAP.md`](ROADMAP.md).
+**Próxima entrega:** Semana 19 · Doctrina · tema = primer pendiente `[ ]` en [`ROADMAP.md`](ROADMAP.md).
